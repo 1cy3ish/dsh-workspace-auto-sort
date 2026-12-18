@@ -1,0 +1,4 @@
+- insert:
+    - id: workspace-auto-sort
+      name: dsh-workspace-auto-sort
+      config: {}

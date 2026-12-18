@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace auto-sort",
+    "description": "Sorts existing workspaces by their latest assistant reply time on activation, then moves a workspace to the top immediately only when you send a message in a root session. Clicking sessions or background replies never reorder workspaces, so concurrent runs do not fight for the top slot."
+  }
+}
